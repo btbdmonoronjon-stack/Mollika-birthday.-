@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>শুভ জন্মদিন, মল্লিকা ❤️</title>
+<style>
+*{box-sizing:border-box} 
+body{margin:0;min-height:100vh;font-family:"Noto Sans Bengali","Hind Siliguri",system-ui,sans-serif;color:#fff;background:radial-gradient(circle at top,#5b1647 0,#230d2d 48%,#100b20 100%);overflow-x:hidden}
+main{min-height:100vh;display:grid;place-items:center;padding:28px 16px;position:relative}
+.card{width:min(100%,520px);text-align:center;padding:34px 24px 38px;border:1px solid #ffffff35;border-radius:28px;background:#ffffff12;backdrop-filter:blur(12px);box-shadow:0 20px 70px #0006;position:relative;z-index:2}
+.kicker{letter-spacing:3px;color:#ffd1e6;font-size:12px}
+h1{font-size:clamp(34px,9vw,54px);margin:12px 0;color:#ffe0ef;text-shadow:0 0 25px #ff6bab88}
+.subtitle{color:#f9cfe0;font-size:17px}
+.gift{border:0;background:transparent;cursor:pointer;margin:22px auto 8px;display:block;color:inherit}
+.box{width:118px;height:92px;background:linear-gradient(135deg,#ff77a8,#c72b70);border-radius:9px;position:relative;margin:30px auto 0;box-shadow:0 12px 28px #0005;transition:.4s}
+.box:before{content:"";position:absolute;left:49px;top:0;width:20px;height:100%;background:#ffe2a8}
+.box:after{content:"";position:absolute;left:-7px;top:-19px;width:132px;height:24px;border-radius:7px;background:#ff9cbd;box-shadow:0 4px 0 #bd3c72}
+.bow{position:absolute;top:-42px;left:43px;width:32px;height:24px;border:8px solid #ffe2a8;border-radius:80% 10% 80% 10%;transform:rotate(25deg)}
+.bow:after{content:"";position:absolute;width:32px;height:24px;border:8px solid #ffe2a8;border-radius:10% 80% 10% 80%;left:10px;top:-8px;transform:rotate(65deg)}
+.hint{font-size:14px;color:#ffd5e6;margin-top:18px}
+.letter{display:none;text-align:left;margin-top:28px;padding:23px 20px;border-radius:20px;background:#fff8fc;color:#57213e;line-height:1.9;animation:rise .7s ease}
+.letter h2{text-align:center;color:#b32668;margin:0 0 12px}
+.letter p{margin:10px 0}
+.signature{text-align:right;color:#a52b65;font-weight:700}
+button:focus-visible{outline:3px solid white;outline-offset:6px}
+.open .box{transform:translateY(10px) rotate(-5deg);opacity:.3}
+.open .letter{display:block}
+.hearts span{position:fixed;bottom:-40px;color:#ff9fc6;opacity:.65;animation:float 9s linear infinite;z-index:1}
+.hearts span:nth-child(1){left:8%;animation-delay:0s;font-size:22px}.hearts span:nth-child(2){left:27%;animation-delay:3s;font-size:16px}.hearts span:nth-child(3){left:70%;animation-delay:1s;font-size:25px}.hearts span:nth-child(4){left:90%;animation-delay:5s;font-size:18px}
+@keyframes float{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="hearts" aria-hidden="true"><span>♥</span><span>♥</span><span>♥</span><span>♥</span></div>
+<main>
+<section class="card" id="card">
+<div class="kicker">A LITTLE SURPRISE FOR YOU</div>
+<h1>শুভ জন্মদিন<br>মল্লিকা! ❤️</h1>
+<p class="subtitle">আজকের দিনটা তোমার মতোই সুন্দর হোক।</p>
+<button class="gift" id="gift" aria-label="উপহার খুলুন">
+<div class="box"><div class="bow"></div></div>
+<div class="hint">🎁 উপহারটি খুলতে এখানে ক্লিক করো</div>
+</button>
+<div class="letter" id="letter" aria-live="polite">
+<h2>প্রিয় মল্লিকা, 🌸</h2>
+<p><strong>Happy Birthday to someone truly special! ❤️</strong></p>
+<p>তুমি শুধু একজন মানুষ নও, তুমি এমন এক অনুভূতি, যাকে শব্দে প্রকাশ করা কঠিন। তোমার জীবনের প্রতিটি অধ্যায় হোক সুন্দর, প্রতিটি স্বপ্ন হোক বাস্তব।</p>
+<p>জীবন তোমাকে সেই সুখগুলো দিক, যেগুলোর জন্য তোমার মন অপেক্ষা করে। ভালো থেকো, নিজের মতো করে সুন্দর থেকো। 🎂✨</p>
+<p class="signature">তোমার,<br><strong>মনোরঞ্জন সাহা</strong> ❤️</p>
+</div>
+</section>
+</main>
+<script>
+document.getElementById('gift').addEventListener('click',function(){
+ document.getElementById('card').classList.add('open');
+ this.querySelector('.hint').textContent='তোমার জন্য ছোট্ট একটি চিঠি ❤️';
+});
+</script>
+</body>
+</html>
